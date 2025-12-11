@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Product Listing Website</h1>
+    </header>
+
+    <!-- Filters -->
+    <div class="filters">
+        <select id="ownerFilter">
+            <option value="all">All Owners</option>
+            <option value="Alice">Alice</option>
+            <option value="Bob">Bob</option>
+            <option value="Sara">Sara</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="low">Below $50</option>
+            <option value="mid">$50 - $100</option>
+            <option value="high">Above $100</option>
+        </select>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card" id="productCard">
+        <img id="productImg" src="" alt="Product" />
+
+        <h2 id="productTitle"></h2>
+        <p id="productOwner"></p>
+        <p id="productPrice"></p>
+
+        <div class="buttons">
+            <button onclick="prevProduct()">Previous</button>
+            <button onclick="nextProduct()">Next</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
